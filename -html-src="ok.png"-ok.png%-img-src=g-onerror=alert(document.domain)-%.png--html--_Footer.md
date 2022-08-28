@@ -1,1 +1,0 @@
-<html src="ok.png">ok.png%<img src=g onerror=alert(document.domain)>%.png</html>

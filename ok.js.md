@@ -1,0 +1,1 @@
+<html src="ok.ok.js">ok.js%<img src=ok.js onerror=alert(document.domain)>%.png</html>
